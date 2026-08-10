@@ -17,11 +17,13 @@
   }
 
   const progressBar = document.querySelector('.reading-progress span');
+  const caseNav = document.querySelector('.case-nav');
   const navLinks = [...document.querySelectorAll('.case-nav a')];
   const sections = navLinks
     .map((link) => document.querySelector(link.getAttribute('href')))
     .filter(Boolean);
   let frameRequested = false;
+  let activeId = '';
 
   const updateScrollUI = () => {
     const scrollable = document.documentElement.scrollHeight - window.innerHeight;
@@ -40,6 +42,15 @@
       if (active) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     });
+
+    if (activeSection && activeSection.id !== activeId) {
+      activeId = activeSection.id;
+      const activeLink = navLinks.find((link) => link.hash === `#${activeId}`);
+      if (caseNav && activeLink) {
+        const centeredLeft = activeLink.offsetLeft - (caseNav.clientWidth - activeLink.offsetWidth) / 2;
+        caseNav.scrollTo({ left: Math.max(0, centeredLeft), behavior: reducedMotion ? 'auto' : 'smooth' });
+      }
+    }
 
     frameRequested = false;
   };
@@ -76,6 +87,10 @@
   closeButton?.addEventListener('click', () => lightbox.close());
   lightbox?.addEventListener('click', (event) => {
     if (event.target === lightbox) lightbox.close();
+  });
+  lightbox?.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    lightbox.close();
   });
   lightbox?.addEventListener('close', () => {
     lightboxImage?.removeAttribute('src');
