@@ -65,42 +65,6 @@
   window.addEventListener('resize', requestScrollUpdate);
   updateScrollUI();
 
-  const decisionItems = [...document.querySelectorAll('[data-decision-image]')];
-  const decisionPreview = document.querySelector('.decision-preview');
-  const decisionPreviewImage = decisionPreview?.querySelector('img');
-  let decisionSwapTimer = 0;
-
-  const activateDecision = (item) => {
-    if (!item || !decisionPreview || !decisionPreviewImage) return;
-    decisionItems.forEach((decision) => decision.classList.toggle('is-active', decision === item));
-
-    const nextSource = item.dataset.decisionImage;
-    const nextAlt = item.dataset.decisionAlt || 'Normax Capital product interface';
-    const nextCaption = item.querySelector('h3')?.textContent || 'Normax Capital design decision';
-    if (!nextSource || decisionPreviewImage.getAttribute('src') === nextSource) return;
-
-    window.clearTimeout(decisionSwapTimer);
-    decisionPreview.classList.add('is-changing');
-    const swapImage = () => {
-      decisionPreviewImage.src = nextSource;
-      decisionPreviewImage.alt = nextAlt;
-      decisionPreview.dataset.lightbox = nextSource;
-      decisionPreview.dataset.caption = nextCaption;
-      decisionPreview.classList.remove('is-changing');
-    };
-
-    if (reducedMotion) swapImage();
-    else decisionSwapTimer = window.setTimeout(swapImage, 150);
-  };
-
-  if (decisionItems.length && 'IntersectionObserver' in window) {
-    const decisionObserver = new IntersectionObserver((entries) => {
-      const activeEntry = entries.find((entry) => entry.isIntersecting);
-      if (activeEntry) activateDecision(activeEntry.target);
-    }, { rootMargin: '-34% 0px -46% 0px', threshold: 0 });
-    decisionItems.forEach((item) => decisionObserver.observe(item));
-  }
-
   const lightbox = document.querySelector('.lightbox');
   const lightboxImage = lightbox?.querySelector('img');
   const lightboxCaption = lightbox?.querySelector('figcaption');
