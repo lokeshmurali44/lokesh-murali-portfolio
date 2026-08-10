@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="css/case-study.css?v=20260810">
+  <link rel="stylesheet" href="css/case-study.css?v=20260811">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23EFFF00'/><text x='50' y='70' font-size='50' font-family='Arial Black' font-weight='900' text-anchor='middle' fill='%23111111'>L</text></svg>">
 </head>
 <body>
@@ -66,42 +66,49 @@
       </div>
     </nav>
 
-    <section class="case-section case-shell" id="overview" aria-labelledby="overview-title">
-      <header class="section-heading section-heading--split" data-reveal>
-        <div><p class="section-label">01 / Product Context</p><h2 id="overview-title">Bringing diverse real-world assets into one investment experience.</h2></div>
-        <div class="section-copy">
+    <section class="case-section case-shell overview-editorial" id="overview" aria-labelledby="overview-title">
+      <div class="overview-layout">
+        <header class="section-heading" data-reveal>
+          <p class="section-label">01 / Product Context</p>
+          <h2 id="overview-title">Bringing diverse real-world assets into one investment experience.</h2>
+          <div class="section-copy">
           <p>Normax is a real-world asset investment platform designed to bring multiple investment categories into a unified digital marketplace.</p>
           <p>Investors can discover opportunities across Art, Real Estate, Mines, Agriculture, Energy, and AI &amp; Tech, compare their financial characteristics, review detailed asset information, and invest through fractional digital ownership.</p>
           <p>Beyond discovery, the platform supports wallet connectivity, USDC-based investment, portfolio monitoring, yield withdrawal, buyback management, and transaction tracking.</p>
+          </div>
+        </header>
+        <div class="ecosystem" data-reveal>
+          <div class="ecosystem__assets" aria-label="Six asset classes"><span>Art</span><span>Real Estate</span><span>Mines</span><span>Agriculture</span><span>Energy</span><span>AI &amp; Tech</span></div>
+          <div class="ecosystem__connector" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <strong class="ecosystem__core">Normax<br>Marketplace</strong>
+          <div class="ecosystem__line" aria-hidden="true"></div>
+          <div class="ecosystem__lifecycle" aria-label="Complete investor lifecycle">
+            <article><span>01</span><h3>Discover</h3><p>Browse investment opportunities across multiple asset classes.</p></article>
+            <article><span>02</span><h3>Evaluate</h3><p>Compare valuation, funding progress, investment term, fractional share, and expected return.</p></article>
+            <article><span>03</span><h3>Invest</h3><p>Select token quantities and understand their equivalent USDC value.</p></article>
+            <article><span>04</span><h3>Manage</h3><p>Monitor portfolio value, token holdings, investment performance, and yield.</p></article>
+            <article><span>05</span><h3>Exit &amp; Track</h3><p>Request eligible buybacks and maintain visibility over financial activity.</p></article>
+          </div>
         </div>
-      </header>
-      <div class="opportunity" data-reveal>
-        <div class="asset-cloud" aria-label="Six asset classes"><span>Art</span><span>Real Estate</span><span>Mines</span><span>Agriculture</span><span>Energy</span><span>AI &amp; Tech</span></div>
-        <div class="model-arrow" aria-hidden="true">&#8594;</div><strong>1 Investment<br>Marketplace</strong><div class="model-arrow" aria-hidden="true">&#8594;</div><strong>Complete Investor<br>Lifecycle</strong>
       </div>
-      <div class="capabilities" aria-label="Investor capabilities">
-        <article data-reveal><span>01</span><h3>Discover</h3><p>Browse investment opportunities across multiple asset classes.</p></article>
-        <article data-reveal><span>02</span><h3>Evaluate</h3><p>Compare valuation, funding progress, investment term, fractional share, and expected return.</p></article>
-        <article data-reveal><span>03</span><h3>Invest</h3><p>Select token quantities and understand their equivalent USDC value.</p></article>
-        <article data-reveal><span>04</span><h3>Manage</h3><p>Monitor portfolio value, token holdings, investment performance, and yield.</p></article>
-        <article data-reveal><span>05</span><h3>Exit &amp; Track</h3><p>Request eligible buybacks and maintain visibility over financial activity.</p></article>
-      </div>
+      <p class="overview-statement" data-reveal>6 asset classes. One investment framework.</p>
     </section>
 
     <section class="case-band case-band--ink" id="challenge" aria-labelledby="challenge-title">
       <div class="case-section case-shell">
-        <header class="section-heading section-heading--light" data-reveal><p class="section-label">02 / The Challenge</p><h2 id="challenge-title">Different assets. Different data. One consistent investment journey.</h2></header>
         <div class="challenge-layout">
           <div class="challenge-copy" data-reveal>
+            <p class="section-label">02 / The Challenge</p>
+            <h2 id="challenge-title"><span>Different assets. </span><span>Different data. </span><span>One consistent investment journey.</span></h2>
             <p>The platform had to support opportunities ranging from fine art and residential property to mining assets, agriculture, renewable energy projects, and AI infrastructure.</p>
             <p>Each category carries different information, while every opportunity still needed to feel comparable through a common investment framework.</p>
-            <blockquote>How could we create one scalable investment experience while preserving the information investors need for each asset type?</blockquote>
           </div>
           <div class="challenge-system" aria-label="One investor experience and its connected concerns" data-reveal>
             <strong>One Investor<br>Experience</strong>
             <div><span>Asset Data</span><span>Financial Information</span><span>KYC</span><span>Wallet</span><span>USDC</span><span>Token Ownership</span><span>Yield</span><span>Buyback</span><span>Transactions</span></div>
           </div>
         </div>
+        <blockquote class="challenge-question" data-reveal>How could we create one scalable investment experience while preserving the information investors need for each asset type?</blockquote>
         <div class="challenge-list">
           <article data-reveal><span>01</span><h3>Information Complexity</h3><p>Present substantial asset and financial information without overwhelming the investor.</p></article>
           <article data-reveal><span>02</span><h3>Cross-Category Consistency</h3><p>Maintain predictable interactions across fundamentally different asset classes.</p></article>
@@ -115,31 +122,27 @@
     <section class="case-section case-shell" id="goals" aria-labelledby="goals-title">
       <header class="section-heading" data-reveal><p class="section-label">03 / Design Goals</p><h2 id="goals-title">Reduce uncertainty across the investment journey.</h2></header>
       <div class="goal-grid">
-        <article data-reveal><span>01</span><h3>Make Assets Comparable</h3><p>Create a common structure for value, funding, term, fractional share, and expected return.</p></article>
+        <article class="goal--large" data-reveal><span>01</span><h3>Make Assets Comparable</h3><p>Create a common structure for value, funding, term, fractional share, and expected return.</p></article>
         <article data-reveal><span>02</span><h3>Preserve Asset-Specific Context</h3><p>Adapt filtering and asset details to each category without changing the interaction model.</p></article>
         <article data-reveal><span>03</span><h3>Guide Investment Actions</h3><p>Surface KYC, wallet, token quantities, USDC value, and transaction actions at the right moment.</p></article>
-        <article data-reveal><span>04</span><h3>Keep Ownership Transparent</h3><p>Unify portfolio value, holdings, yield, buybacks, and transaction history.</p></article>
+        <article class="goal--large" data-reveal><span>04</span><h3>Keep Ownership Transparent</h3><p>Unify portfolio value, holdings, yield, buybacks, and transaction history.</p></article>
       </div>
     </section>
 
     <section class="case-band case-band--paper" id="process" aria-labelledby="process-title">
       <div class="case-section case-shell">
         <header class="section-heading section-heading--split" data-reveal><div><p class="section-label">04 / Design Approach</p><h2 id="process-title">From product requirements to an end-to-end investor experience.</h2></div><p class="section-intro">A structured process connected isolated product requirements into a coherent, reusable system.</p></header>
-        <ol class="process-timeline" aria-label="UX process stages" tabindex="0">
-          <li><span>01</span><h3>Requirement Analysis</h3><p>Identified screens, financial information, categories, transaction requirements, and system states.</p></li>
-          <li><span>02</span><h3>Feature Mapping</h3><p>Grouped requirements into discovery, investment, ownership, exit, and account management.</p></li>
-          <li><span>03</span><h3>User Flow</h3><p>Connected features from account creation to portfolio and yield management.</p></li>
-          <li><span>04</span><h3>Information Architecture</h3><p>Structured navigation around investor tasks rather than blockchain operations.</p></li>
-          <li><span>05</span><h3>Marketplace Architecture</h3><p>Created reusable discovery, filtering, and comparison patterns.</p></li>
-          <li><span>06</span><h3>Detailed Experience Design</h3><p>Extended the system into details, wallet, USDC, buybacks, and transactions.</p></li>
-          <li><span>07</span><h3>State Design</h3><p>Designed variations for KYC, wallet connectivity, status, and eligibility.</p></li>
-          <li><span>08</span><h3>UI System &amp; Handoff</h3><p>Applied consistent components and interactions across the platform.</p></li>
+        <ol class="process-timeline" aria-label="Four UX process phases">
+          <li data-reveal><span>01</span><h3>Understand</h3><div><article><h4>Requirement Analysis</h4><p>Identified screens, financial information, categories, transaction requirements, and system states.</p></article><article><h4>Feature Mapping</h4><p>Grouped requirements into discovery, investment, ownership, exit, and account management.</p></article></div></li>
+          <li data-reveal><span>02</span><h3>Structure</h3><div><article><h4>User Flow</h4><p>Connected features from account creation to portfolio and yield management.</p></article><article><h4>Information Architecture</h4><p>Structured navigation around investor tasks rather than blockchain operations.</p></article></div></li>
+          <li data-reveal><span>03</span><h3>Design</h3><div><article><h4>Marketplace Architecture</h4><p>Created reusable discovery, filtering, and comparison patterns.</p></article><article><h4>Detailed Experience Design</h4><p>Extended the system into details, wallet, USDC, buybacks, and transactions.</p></article></div></li>
+          <li data-reveal><span>04</span><h3>Scale</h3><div><article><h4>State Design</h4><p>Designed variations for KYC, wallet connectivity, status, and eligibility.</p></article><article><h4>UI System &amp; Handoff</h4><p>Applied consistent components and interactions across the platform.</p></article></div></li>
         </ol>
       </div>
     </section>
 
     <section class="case-section case-shell" id="requirements" aria-labelledby="requirements-title">
-      <header class="section-heading section-heading--split" data-reveal><div><p class="section-label">05 / Requirement Analysis</p><h2 id="requirements-title">Turning product requirements into connected investor capabilities.</h2></div><p class="section-intro">Independent business functions were organised around what the investor was trying to accomplish rather than treated as isolated screens.</p></header>
+      <header class="section-heading" data-reveal><p class="section-label">05 / Requirement Analysis</p><h2 id="requirements-title">Turning product requirements into connected investor capabilities.</h2></header>
       <div class="feature-map" aria-label="Connected investor capabilities" tabindex="0">
         <article><span>Discover</span><h3>Marketplace</h3><ul><li>Search investments</li><li>Browse six categories</li><li>Filter and sort</li><li>Compare metrics</li><li>Open asset details</li></ul><p>Investment, yield, and status information is visible at listing level.</p></article>
         <article><span>Evaluate</span><h3>Asset Details</h3><ul><li>Overview and funding</li><li>Term and return</li><li>Fractional share</li><li>Category details</li><li>Documents and compliance</li></ul><p>Detail structures adapt while retaining a consistent investment action.</p></article>
@@ -147,13 +150,14 @@
         <article><span>Manage</span><h3>Asset Management</h3><ul><li>Total portfolio value</li><li>Active investments</li><li>Total tokens owned</li><li>Average ROI</li><li>Yield withdrawal</li></ul></article>
         <article><span>Exit &amp; Track</span><h3>Buyback + Transactions</h3><ul><li>Buyback eligibility</li><li>Yield activity</li><li>MoonPay purchases</li><li>Portfolio cashflow</li><li>Status and date filters</li></ul></article>
       </div>
+      <p class="pipeline-statement" data-reveal>Independent business functions were organised around what the investor was trying to accomplish rather than treated as isolated screens.</p>
     </section>
 
     <section class="case-band case-band--navy" id="user-flow" aria-labelledby="flow-title">
-      <div class="case-section case-shell">
+      <div class="case-section case-shell flow-shell">
         <header class="section-heading section-heading--light" data-reveal><p class="section-label">06 / Investor Journey</p><h2 id="flow-title">Connecting discovery, investment, and ownership into one flow.</h2></header>
-        <div class="flow-legend"><span><i></i>User action</span><span><i></i>Decision</span><span><i></i>Product screen</span></div>
         <div class="flow-canvas" aria-label="Normax investor user flow" tabindex="0">
+          <div class="flow-legend" aria-label="Flow legend"><span><i></i>User action</span><span><i></i>Decision</span><span><i></i>Product screen</span></div>
           <div class="flow-track">
             <article class="flow-thumb"><img src="img/case-studies/normax/figma/register.png" alt="Registration screen thumbnail"><b>Create Account</b></article><i>&#8594;</i>
             <article><b>Secure Account with Authenticator</b></article><i>&#8594;</i><article><b>Log In</b></article><i>&#8594;</i><article><b>Complete KYC</b></article><i>&#8594;</i>
@@ -172,9 +176,10 @@
 
     <section class="case-section case-shell" id="architecture" aria-labelledby="architecture-title">
       <header class="section-heading" data-reveal><p class="section-label">07 / Information Architecture</p><h2 id="architecture-title">Navigation organised around the investor lifecycle.</h2></header>
-      <blockquote class="ia-statement" data-reveal>Instead of structuring the platform around blockchain operations, navigation was organised around familiar investor tasks: discover, invest, manage, exit, and review.</blockquote>
+      <blockquote class="ia-statement" data-reveal><strong>Organised around investor tasks, not blockchain operations.</strong><span>Instead of structuring the platform around blockchain operations, navigation was organised around familiar investor tasks: discover, invest, manage, exit, and review.</span></blockquote>
       <div class="sitemap" aria-label="Normax information architecture" tabindex="0">
         <div class="sitemap__root">Normax Investor Platform</div>
+        <p class="sitemap__group-label">Core Investment Experience</p>
         <div class="sitemap__branches">
           <article><h3>Marketplace</h3><p>Asset Categories</p><p>Search &amp; Filters</p><p>Asset Details</p><p>Token Investment</p></article>
           <article><h3>Asset Management</h3><p>Portfolio KPIs</p><p>Portfolio Assets</p><p>Token Holdings</p><p>Yield Withdrawal</p></article>
@@ -182,28 +187,33 @@
           <article><h3>Buy USDC</h3><p>Amount</p><p>Funding / Payment</p><p>Confirmation</p></article>
           <article><h3>Your Transactions</h3><p>Yield &amp; Withdrawals</p><p>MoonPay Purchases</p><p>Status &amp; Date Filters</p></article>
         </div>
-        <div class="sitemap__support"><span>Profile</span><span>Settings / Notifications</span><span>Help / FAQ</span></div>
+        <p class="sitemap__group-label sitemap__group-label--support">Account &amp; Support</p>
+        <div class="sitemap__support"><span>Profile</span><span>Settings</span><span>Notifications</span><span>Help</span><span>FAQ</span></div>
       </div>
     </section>
 
     <section class="case-band case-band--paper" id="marketplace" aria-labelledby="marketplace-title">
-      <div class="case-section case-shell">
-        <header class="section-heading section-heading--split" data-reveal><div><p class="section-label">08 / Marketplace Experience</p><h2 id="marketplace-title">One discovery pattern designed to scale across six asset classes.</h2></div><p class="section-intro">A consistent listing hierarchy supports comparison without forcing investors to learn a different interface for every category.</p></header>
-        <div class="hierarchy-strip" aria-label="Asset card information hierarchy"><span>Asset Identity</span><span>Investment Value</span><span>Funding Progress</span><span>Investment Structure</span><span>Return Indicator</span><span>Availability</span></div>
-        <figure class="annotated-screen" data-reveal>
+      <div class="case-section case-shell marketplace-shell">
+        <div class="marketplace-system">
+          <header class="section-heading" data-reveal><p class="section-label">08 / Marketplace Experience</p><h2 id="marketplace-title">One discovery pattern designed to scale across six asset classes.</h2><p class="section-intro">A consistent listing hierarchy supports comparison without forcing investors to learn a different interface for every category.</p></header>
+          <figure class="annotated-screen" data-reveal>
           <button type="button" data-lightbox="img/case-studies/normax/figma/marketplace.png" data-caption="Normax marketplace with reusable financial hierarchy"><img src="img/case-studies/normax/figma/marketplace.png" alt="Normax marketplace with category navigation, filters and investment listings" width="1440" height="1082" loading="lazy"></button>
-          <ol><li><b>01</b> Consistent financial hierarchy</li><li><b>02</b> Category-based browsing</li><li><b>03</b> Funding progress visibility</li><li><b>04</b> Comparable investment metrics</li><li><b>05</b> Status-first scanning</li></ol>
-        </figure>
+          <ol><li><b>01</b> Consistent financial hierarchy</li><li><b>02</b> Category-based browsing</li><li><b>03</b> Funding progress visibility</li><li><b>04</b> Comparable investment metrics</li><li><b>05</b> Status-first scanning</li><li><b>06</b> Progressive disclosure</li></ol>
+          </figure>
+        </div>
+        <div class="hierarchy-strip" aria-label="Asset card information hierarchy"><span>Asset Identity</span><span>Investment Value</span><span>Funding Progress</span><span>Investment Structure</span><span>Return Indicator</span><span>Availability</span></div>
 
-        <div class="market-subsection split-feature">
+        <div class="market-subsection split-feature filter-chapter">
           <div data-reveal><p class="section-label">Contextual Filtering</p><h3>Consistent at the top. Contextual underneath.</h3><p>Common filters remain predictable across the marketplace, while category-specific controls change depending on the selected investment type.</p>
             <div class="filter-list"><p><b>Real Estate</b> Location, Property Type, Status, Investment, Yield</p><p><b>Mines</b> Location, Commodity Type, Status, Investment, Yield</p><p><b>Agriculture</b> Location, Produce Type, Status, Investment, Yield</p><p><b>Energy</b> Energy Type, Relevant investment filters</p><p><b>AI &amp; Tech</b> Startup Type, Relevant investment filters</p></div>
           </div>
           <button class="screen-button" type="button" data-lightbox="img/case-studies/normax/figma/marketplace-filter.png" data-caption="Contextual filters in the Normax marketplace"><img src="img/case-studies/normax/figma/marketplace-filter.png" alt="Normax marketplace filter panel" width="1440" height="920" loading="lazy"></button>
+          <p class="filter-statement">Same interaction. Different context.</p>
         </div>
 
         <div class="market-subsection">
           <div class="subsection-heading" data-reveal><p class="section-label">Progressive Detail</p><h3>Scan first. Evaluate deeper when interested.</h3><p>Marketplace cards expose comparison-level information. Selecting an investment opens detail specific to that asset category.</p></div>
+          <div class="detail-sequence" aria-label="Progressive detail sequence"><span>Scan</span><i>&rarr;</i><span>Compare</span><i>&rarr;</i><span>Evaluate</span><i>&rarr;</i><span>Invest</span></div>
           <div class="detail-gallery">
             <article><button type="button" data-lightbox="img/case-studies/normax/figma/real-estate-detail.png" data-caption="Real Estate asset detail"><img src="img/case-studies/normax/figma/real-estate-detail.png" alt="Normax real estate asset detail screen" loading="lazy"></button><div><h4>Real Estate</h4><p>Property, compliance, financials, tokenisation, documents</p></div></article>
             <article><button type="button" data-lightbox="img/case-studies/normax/figma/mine-detail.png" data-caption="Mine asset detail"><img src="img/case-studies/normax/figma/mine-detail.png" alt="Normax mine asset detail screen" loading="lazy"></button><div><h4>Mines</h4><p>Commodity, reserves, mine type, production, compliance</p></div></article>
@@ -216,13 +226,16 @@
 
     <section class="case-section case-shell" id="decisions" aria-labelledby="decisions-title">
       <header class="section-heading" data-reveal><p class="section-label">09 / Design Decisions</p><h2 id="decisions-title">Making complex investment information easier to act on.</h2></header>
-      <div class="decision-stack">
-        <article data-reveal><span>01</span><div><h3>A Shared Investment Language</h3><b>Decision</b><p>Funding progress, term, fractional share, and expected return remain consistently positioned.</p><b>Why</b><p>Investors build familiarity as they move between categories.</p></div></article>
-        <article class="decision-visual"><button type="button" data-lightbox="img/case-studies/normax/figma/marketplace-all.png" data-caption="Complete Normax marketplace experience"><img src="img/case-studies/normax/figma/marketplace-all.png" alt="Extended Normax marketplace interface" loading="lazy"></button><div><span>02</span><h3>Category-Specific Detail Models</h3><b>Decision</b><p>Each category exposes information relevant to its real-world characteristics.</p><b>Why</b><p>Property, mining, agriculture, energy, and AI require different evaluation data.</p></div></article>
-        <article data-reveal><span>03</span><div><h3>Investment Action Remains Consistent</h3><b>Decision</b><p>Token quantity, equivalent USDC value, and wallet action stay consistent.</p><b>Why</b><p>The asset information changes while the investment interaction remains familiar.</p></div></article>
-        <article data-reveal><span>04</span><div><h3>Verification Without Blocking Discovery</h3><b>Decision</b><p>KYC status is surfaced with a Complete Verification action instead of hiding the catalogue.</p><b>Why</b><p>Users can understand opportunities before reaching a transaction requirement.</p></div></article>
-        <article class="decision-visual decision-visual--reverse"><button type="button" data-lightbox="img/case-studies/normax/figma/asset-management.png" data-caption="Asset Management before and after wallet connection"><img src="img/case-studies/normax/figma/asset-management.png" alt="Normax Asset Management dashboard" loading="lazy"></button><div><span>05</span><h3>Wallet State Changes the Action, Not the Layout</h3><b>Decision</b><p>Portfolio and yield structure remains stable while wallet-dependent actions change.</p><b>Why</b><p>Users keep context rather than entering a disconnected workflow.</p></div></article>
-        <article data-reveal><span>06</span><div><h3>Financial Activity in One Statement</h3><b>Decision</b><p>Yield, withdrawals, and MoonPay purchases share one filterable transaction statement.</p><b>Why</b><p>Users have one place to trace financial activity across the platform.</p></div></article>
+      <div class="decision-story">
+        <div class="decision-stack">
+          <article class="is-active" data-decision-image="img/case-studies/normax/figma/marketplace.png" data-decision-alt="Normax marketplace showing shared investment metrics"><span>01</span><div><h3>A Shared Investment Language</h3><b>Decision</b><p>Funding progress, term, fractional share, and expected return remain consistently positioned.</p><b>Why</b><p>Investors build familiarity as they move between categories.</p></div><img class="decision-mobile-visual" src="img/case-studies/normax/figma/marketplace.png" alt="Normax marketplace showing shared investment metrics" loading="lazy"></article>
+          <article data-decision-image="img/case-studies/normax/figma/real-estate-detail.png" data-decision-alt="Real Estate category-specific detail model"><span>02</span><div><h3>Category-Specific Detail Models</h3><b>Decision</b><p>Each category exposes information relevant to its real-world characteristics.</p><b>Why</b><p>Property, mining, agriculture, energy, and AI require different evaluation data.</p></div><img class="decision-mobile-visual" src="img/case-studies/normax/figma/real-estate-detail.png" alt="Real Estate category-specific detail model" loading="lazy"></article>
+          <article data-decision-image="img/case-studies/normax/figma/mine-detail.png" data-decision-alt="Normax asset detail with consistent investment action"><span>03</span><div><h3>Investment Action Remains Consistent</h3><b>Decision</b><p>Token quantity, equivalent USDC value, and wallet action stay consistent.</p><b>Why</b><p>The asset information changes while the investment interaction remains familiar.</p></div><img class="decision-mobile-visual" src="img/case-studies/normax/figma/mine-detail.png" alt="Normax asset detail with consistent investment action" loading="lazy"></article>
+          <article data-decision-image="img/case-studies/normax/figma/marketplace-all.png" data-decision-alt="Normax marketplace with verification state visible"><span>04</span><div><h3>Verification Without Blocking Discovery</h3><b>Decision</b><p>KYC status is surfaced with a Complete Verification action instead of hiding the catalogue.</p><b>Why</b><p>Users can understand opportunities before reaching a transaction requirement.</p></div><img class="decision-mobile-visual" src="img/case-studies/normax/figma/marketplace-all.png" alt="Normax marketplace with verification state visible" loading="lazy"></article>
+          <article data-decision-image="img/case-studies/normax/figma/asset-management.png" data-decision-alt="Normax Asset Management dashboard"><span>05</span><div><h3>Wallet State Changes the Action, Not the Layout</h3><b>Decision</b><p>Portfolio and yield structure remains stable while wallet-dependent actions change.</p><b>Why</b><p>Users keep context rather than entering a disconnected workflow.</p></div><img class="decision-mobile-visual" src="img/case-studies/normax/figma/asset-management.png" alt="Normax Asset Management dashboard" loading="lazy"></article>
+          <article data-decision-image="img/case-studies/normax/figma/transactions.png" data-decision-alt="Normax consolidated transaction statement"><span>06</span><div><h3>Financial Activity in One Statement</h3><b>Decision</b><p>Yield, withdrawals, and MoonPay purchases share one filterable transaction statement.</p><b>Why</b><p>Users have one place to trace financial activity across the platform.</p></div><img class="decision-mobile-visual" src="img/case-studies/normax/figma/transactions.png" alt="Normax consolidated transaction statement" loading="lazy"></article>
+        </div>
+        <button class="decision-preview" type="button" data-lightbox="img/case-studies/normax/figma/marketplace.png" data-caption="A Shared Investment Language"><img src="img/case-studies/normax/figma/marketplace.png" alt="Normax marketplace showing shared investment metrics" width="1440" height="1082" loading="lazy"><span>Open current screen <i aria-hidden="true">&#8599;</i></span></button>
       </div>
     </section>
 
@@ -270,6 +283,6 @@
     <div><a href="all-work.html">All Work</a><a href="index.html#recommendations">Recommendations</a></div>
   </footer>
   <dialog class="lightbox" aria-label="Expanded project screen"><button class="lightbox__close" type="button" aria-label="Close image">&times;</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
-  <script src="js/case-study.js?v=20260810"></script>
+  <script src="js/case-study.js?v=20260811"></script>
 </body>
 </html>
